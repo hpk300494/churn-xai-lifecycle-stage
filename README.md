@@ -2,7 +2,6 @@
 
 > **Exploratory, proxy dataset.** The data are the public IBM Telco Customer Churn file, a single cross-sectional snapshot used as a proxy for B2B SaaS. Nothing here is evidence about real B2B SaaS customers, and none of it is causal.
 
-Code for Hanaa Parvez Khan's DBA thesis at SSBM Geneva, *Predicting Customer Churn in B2B SaaS Platforms Using Explainable AI (XAI)*.
 
 ## Contents
 - `notebooks/Telco_Churn_Lifecycle_XAI_Pipeline.ipynb` - the full pipeline (data prep, lifecycle stages from tenure, 5 algorithms pooled and per stage, SHAP, LIME, noise ceilings, composition checks, decision-level comparison).
